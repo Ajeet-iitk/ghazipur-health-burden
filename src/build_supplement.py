@@ -473,7 +473,7 @@ source_rows = [
     (16, "JSPS health camp report", "Jan Sewa Prashikshan Sansthan", "16 January 2026", "Bhitari, Ghazipur", "Qualitative evidence of NGO outreach", "Single camp report; no denominator; not surveillance", "https://jspsindia.org.in/news-detail.php?slug=free-health-camp-serves-200-villagers"),
     (17, "PVCHR Annual Report 2019", "People's Vigilance Committee on Human Rights", "2019", "Varanasi / Ghazipur division", "Qualitative human-rights and health outreach context", "No robust Ghazipur-specific quantitative data", "—"),
     (18, "Tribune India mega health camp report", "Tribune India", "September-October 2026", "Ghazipur district", "Qualitative evidence of unmet demand", "Media report; service counts not surveillance data", "https://www.tribuneindia.com/news/free-healthcare/six-day-free-mega-health-camp-brings-doctors-from-across-india-to-ghazipur-serving-over-35200-patients-and-completing-346-surgeries"),
-    (19, "Rural Health Statistics 2021-22", "Ministry of Health and Family Welfare", "2021-22", "India / states", "Rural population norms used in national health statistics", "Normative context; not a measure of functional readiness", "?"),
+    (19, "Rural Health Statistics 2021-22", "Ministry of Health and Family Welfare", "2021-22", "India / states", "Rural population norms used in national health statistics", "Normative context; not a measure of functional readiness", "\u2014"),
 ]
 add_table_sheet(
     wb, "S10_Source_register",
