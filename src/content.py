@@ -385,5 +385,5 @@ REFERENCES = ['International Institute for Population Sciences (IIPS) and Macro 
  'Tribune India. Six-day free mega health camp brings doctors from across India to Ghazipur, serving over '
  '35,200 patients and completing 346 surgeries [Internet]. 2026 [cited 2026 Dec 29]. Available from: '
  'https://www.tribuneindia.com/news/free-healthcare/six-day-free-mega-health-camp-brings-doctors-from-across-india-to-ghazipur-serving-over-35200-patients-and-completing-346-surgeries',
- 'Ministry of Health and Family Welfare, Government of India. Rural Health Statistics 2021-22 [Internet]. New '
- 'Delhi: MoHFW; 2022 [cited 2026 Dec 29]. Available from: https://hmis.mohfw.gov.in/downloadfile?filepath=publications/Rural-Health-Statistics/RHS%202021-22.pdf']
+ 'Ministry of Health and Family Welfare, Government of India. Rural Health Statistics 2021-22. New '
+ 'Delhi: MoHFW; 2022.']

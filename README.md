@@ -33,7 +33,8 @@ The package has **not** been submitted to any journal.
 
 Raw downloaded source PDFs (`data/`) are not committed to this repository because of their size
 and because third-party documents remain subject to their publishers' terms. Source URLs and
-identifiers are listed in Table S10 of the supplementary workbook and in the manuscript references.
+identifiers, where available, are listed in Table S10 of the supplementary workbook and in the manuscript
+references.
 
 ## Verified manuscript metrics
 
